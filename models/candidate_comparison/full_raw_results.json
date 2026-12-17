@@ -1,0 +1,30 @@
+{
+  "model_file": "/Users/prajaktadilipgodhane/cybershield/models/candidate_comparison/xgboost_full_raw_42.joblib",
+  "feature_count": 42,
+  "training_rows": 2100003,
+  "test_rows": 440044,
+  "validation": {
+    "threshold": 0.13457831740379333,
+    "accuracy": 0.9908889178129593,
+    "precision": 0.9254628644392424,
+    "recall": 0.9980492282976648,
+    "f1": 0.9603864734299516,
+    "false_positive_rate": 0.01000203467514805,
+    "true_negative": 277341,
+    "false_positive": 2802,
+    "false_negative": 68,
+    "true_positive": 34790
+  },
+  "held_out_test": {
+    "threshold": 0.13457831740379333,
+    "accuracy": 0.9850174073501741,
+    "precision": 0.9334597356085743,
+    "recall": 0.9968951785272346,
+    "f1": 0.9641351473380152,
+    "false_positive_rate": 0.017989463192367935,
+    "true_negative": 344833,
+    "false_positive": 6317,
+    "false_negative": 276,
+    "true_positive": 88618
+  }
+}

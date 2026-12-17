@@ -1,0 +1,31 @@
+{
+  "model_file": "/Users/prajaktadilipgodhane/cybershield/models/candidate_comparison/hist_gradient_full_raw_42.joblib",
+  "feature_count": 42,
+  "training_rows": 600000,
+  "test_rows": 440044,
+  "iterations_used": 180,
+  "validation": {
+    "threshold": 0.20269463598163473,
+    "accuracy": 0.9907444444444444,
+    "precision": 0.9253425295926927,
+    "recall": 0.9967871485943776,
+    "f1": 0.9597370583401807,
+    "false_positive_rate": 0.010007496251874063,
+    "true_negative": 79239,
+    "false_positive": 801,
+    "false_negative": 32,
+    "true_positive": 9928
+  },
+  "held_out_test": {
+    "threshold": 0.20269463598163473,
+    "accuracy": 0.9854128223541282,
+    "precision": 0.9354126851724757,
+    "recall": 0.9966026953450177,
+    "f1": 0.9650386976247665,
+    "false_positive_rate": 0.017419906023067065,
+    "true_negative": 345033,
+    "false_positive": 6117,
+    "false_negative": 302,
+    "true_positive": 88592
+  }
+}

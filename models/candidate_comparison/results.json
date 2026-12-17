@@ -1,0 +1,89 @@
+[
+  {
+    "candidate": "xgboost_42",
+    "model_file": "/Users/prajaktadilipgodhane/cybershield/models/candidate_comparison/xgboost_42.joblib",
+    "feature_count": 42,
+    "validation": {
+      "threshold": 0.9079281687736511,
+      "accuracy": 0.9232655621774216,
+      "precision": 0.9947668442201664,
+      "recall": 0.8919519041434497,
+      "f1": 0.940557973095359,
+      "false_positive_rate": 0.01,
+      "true_negative": 11088,
+      "false_positive": 112,
+      "false_negative": 2579,
+      "true_positive": 21290
+    },
+    "held_out_test": {
+      "threshold": 0.9079281687736511,
+      "accuracy": 0.930257979886314,
+      "precision": 0.9590251368147668,
+      "recall": 0.9123135974587487,
+      "f1": 0.9350863706249435,
+      "false_positive_rate": 0.04775675675675676,
+      "true_negative": 35233,
+      "false_positive": 1767,
+      "false_negative": 3975,
+      "true_positive": 41357
+    }
+  },
+  {
+    "candidate": "random_forest_42",
+    "model_file": "/Users/prajaktadilipgodhane/cybershield/models/candidate_comparison/random_forest_42.joblib",
+    "feature_count": 42,
+    "validation": {
+      "threshold": 0.8120739938895902,
+      "accuracy": 0.9178761869457356,
+      "precision": 0.9947202187337953,
+      "recall": 0.8840336838577234,
+      "f1": 0.9361164100971563,
+      "false_positive_rate": 0.01,
+      "true_negative": 11088,
+      "false_positive": 112,
+      "false_negative": 2768,
+      "true_positive": 21101
+    },
+    "held_out_test": {
+      "threshold": 0.8120739938895902,
+      "accuracy": 0.9277802069669144,
+      "precision": 0.9680340336533891,
+      "recall": 0.8985043677755228,
+      "f1": 0.9319741900054915,
+      "false_positive_rate": 0.036351351351351355,
+      "true_negative": 35655,
+      "false_positive": 1345,
+      "false_negative": 4601,
+      "true_positive": 40731
+    }
+  },
+  {
+    "candidate": "extra_trees_42",
+    "model_file": "/Users/prajaktadilipgodhane/cybershield/models/candidate_comparison/extra_trees_42.joblib",
+    "feature_count": 42,
+    "validation": {
+      "threshold": 0.7027546174521925,
+      "accuracy": 0.8883914568422253,
+      "precision": 0.9944496754051242,
+      "recall": 0.8407138966860782,
+      "f1": 0.9111423901198692,
+      "false_positive_rate": 0.01,
+      "true_negative": 11088,
+      "false_positive": 112,
+      "false_negative": 3802,
+      "true_positive": 20067
+    },
+    "held_out_test": {
+      "threshold": 0.7027546174521925,
+      "accuracy": 0.9047272020599524,
+      "precision": 0.9644432330640765,
+      "recall": 0.8586208417894644,
+      "f1": 0.9084607305403197,
+      "false_positive_rate": 0.03878378378378378,
+      "true_negative": 35565,
+      "false_positive": 1435,
+      "false_negative": 6409,
+      "true_positive": 38923
+    }
+  }
+]

@@ -1,0 +1,294 @@
+{
+  "comparison_note": "Same official held-out test records and labels for both artifacts. Thresholds in the curve are fixed in advance; stored model thresholds were calibrated on separate validation data. Live performance remains unmeasured.",
+  "dataset": "Official UNSW-NB15 testing split",
+  "models": {
+    "Random Forest (active)": {
+      "accuracy": 0.9277802069669144,
+      "artifact": "models/cybershield_live_model_v1.joblib",
+      "attack_category_recall": {
+        "Analysis": {
+          "detected": 620,
+          "recall": 0.9158050221565731,
+          "samples": 677
+        },
+        "Backdoor": {
+          "detected": 577,
+          "recall": 0.9897084048027445,
+          "samples": 583
+        },
+        "DoS": {
+          "detected": 3957,
+          "recall": 0.9677182685253118,
+          "samples": 4089
+        },
+        "Exploits": {
+          "detected": 10625,
+          "recall": 0.9544556234279554,
+          "samples": 11132
+        },
+        "Fuzzers": {
+          "detected": 2380,
+          "recall": 0.39260969976905313,
+          "samples": 6062
+        },
+        "Generic": {
+          "detected": 18816,
+          "recall": 0.997085475067564,
+          "samples": 18871
+        },
+        "Reconnaissance": {
+          "detected": 3385,
+          "recall": 0.9682494279176201,
+          "samples": 3496
+        },
+        "Shellcode": {
+          "detected": 329,
+          "recall": 0.8703703703703703,
+          "samples": 378
+        },
+        "Worms": {
+          "detected": 42,
+          "recall": 0.9545454545454546,
+          "samples": 44
+        }
+      },
+      "f1": 0.9319741900054915,
+      "false_positive_rate": 0.036351351351351355,
+      "feature_count": 42,
+      "precision": 0.9680340336533891,
+      "recall": 0.8985043677755228,
+      "roc_auc": 0.9841151802556991,
+      "rows": 82332,
+      "threshold": 0.8120739938895902,
+      "threshold_tradeoff": [
+        {
+          "is_validation_selected_model_threshold": false,
+          "measured_test_fpr": 0.21043243243243243,
+          "test_f1": 0.9101317247322418,
+          "test_precision": 0.850682724762197,
+          "test_recall": 0.9785140739433513,
+          "threshold": 0.5,
+          "use_for_threshold_selection": false
+        },
+        {
+          "is_validation_selected_model_threshold": false,
+          "measured_test_fpr": 0.14881081081081082,
+          "test_f1": 0.9229009089175618,
+          "test_precision": 0.8877838014103453,
+          "test_recall": 0.9609106150180887,
+          "threshold": 0.6,
+          "use_for_threshold_selection": false
+        },
+        {
+          "is_validation_selected_model_threshold": false,
+          "measured_test_fpr": 0.0937027027027027,
+          "test_f1": 0.930409433631422,
+          "test_precision": 0.9244925516159944,
+          "test_recall": 0.9364025412512132,
+          "threshold": 0.7,
+          "use_for_threshold_selection": false
+        },
+        {
+          "is_validation_selected_model_threshold": false,
+          "measured_test_fpr": 0.04137837837837838,
+          "test_f1": 0.9325300107059065,
+          "test_precision": 0.9639510242524134,
+          "test_recall": 0.9030927380217065,
+          "threshold": 0.8,
+          "use_for_threshold_selection": false
+        },
+        {
+          "is_validation_selected_model_threshold": true,
+          "measured_test_fpr": 0.036351351351351355,
+          "test_f1": 0.9319741900054915,
+          "test_precision": 0.9680340336533891,
+          "test_recall": 0.8985043677755228,
+          "threshold": 0.8120739938895902,
+          "use_for_threshold_selection": false
+        },
+        {
+          "is_validation_selected_model_threshold": false,
+          "measured_test_fpr": 0.020864864864864864,
+          "test_f1": 0.9295565358718365,
+          "test_precision": 0.9810821407567144,
+          "test_recall": 0.8831730345010147,
+          "threshold": 0.85,
+          "use_for_threshold_selection": false
+        },
+        {
+          "is_validation_selected_model_threshold": false,
+          "measured_test_fpr": 0.007648648648648649,
+          "test_f1": 0.9130875081908619,
+          "test_precision": 0.9926689635520556,
+          "test_recall": 0.8453189799699992,
+          "threshold": 0.9,
+          "use_for_threshold_selection": false
+        },
+        {
+          "is_validation_selected_model_threshold": false,
+          "measured_test_fpr": 0.002162162162162162,
+          "test_f1": 0.8787298922235528,
+          "test_precision": 0.9977571560739017,
+          "test_recall": 0.7850745610165005,
+          "threshold": 0.95,
+          "use_for_threshold_selection": false
+        },
+        {
+          "is_validation_selected_model_threshold": false,
+          "measured_test_fpr": 0.00043243243243243243,
+          "test_f1": 0.8150509537496734,
+          "test_precision": 0.9994873109459113,
+          "test_recall": 0.6880790611488573,
+          "threshold": 0.98,
+          "use_for_threshold_selection": false
+        }
+      ],
+      "thresholds_from_artifact": true
+    },
+    "XGBoost (42-feature candidate)": {
+      "accuracy": 0.930257979886314,
+      "artifact": "models/candidate_comparison/xgboost_42.joblib",
+      "attack_category_recall": {
+        "Analysis": {
+          "detected": 620,
+          "recall": 0.9158050221565731,
+          "samples": 677
+        },
+        "Backdoor": {
+          "detected": 572,
+          "recall": 0.9811320754716981,
+          "samples": 583
+        },
+        "DoS": {
+          "detected": 3975,
+          "recall": 0.9721203228173148,
+          "samples": 4089
+        },
+        "Exploits": {
+          "detected": 10730,
+          "recall": 0.9638878907653611,
+          "samples": 11132
+        },
+        "Fuzzers": {
+          "detected": 2811,
+          "recall": 0.46370834708017156,
+          "samples": 6062
+        },
+        "Generic": {
+          "detected": 18826,
+          "recall": 0.9976153886916432,
+          "samples": 18871
+        },
+        "Reconnaissance": {
+          "detected": 3447,
+          "recall": 0.9859839816933639,
+          "samples": 3496
+        },
+        "Shellcode": {
+          "detected": 334,
+          "recall": 0.8835978835978836,
+          "samples": 378
+        },
+        "Worms": {
+          "detected": 42,
+          "recall": 0.9545454545454546,
+          "samples": 44
+        }
+      },
+      "f1": 0.9350863706249435,
+      "false_positive_rate": 0.04775675675675676,
+      "feature_count": 42,
+      "precision": 0.9590251368147668,
+      "recall": 0.9123135974587487,
+      "roc_auc": 0.9834280876106849,
+      "rows": 82332,
+      "threshold": 0.9079281687736511,
+      "threshold_tradeoff": [
+        {
+          "is_validation_selected_model_threshold": false,
+          "measured_test_fpr": 0.2658378378378378,
+          "test_f1": 0.8935752033131775,
+          "test_precision": 0.8191612582964093,
+          "test_recall": 0.9828597899938234,
+          "threshold": 0.5,
+          "use_for_threshold_selection": false
+        },
+        {
+          "is_validation_selected_model_threshold": false,
+          "measured_test_fpr": 0.2162972972972973,
+          "test_f1": 0.9061730926989335,
+          "test_precision": 0.8466505710124933,
+          "test_recall": 0.9746977852289773,
+          "threshold": 0.6,
+          "use_for_threshold_selection": false
+        },
+        {
+          "is_validation_selected_model_threshold": false,
+          "measured_test_fpr": 0.16356756756756757,
+          "test_f1": 0.9179468281126613,
+          "test_precision": 0.8780895594545052,
+          "test_recall": 0.9615944586605488,
+          "threshold": 0.7,
+          "use_for_threshold_selection": false
+        },
+        {
+          "is_validation_selected_model_threshold": false,
+          "measured_test_fpr": 0.10837837837837838,
+          "test_f1": 0.9285822856274293,
+          "test_precision": 0.9142686107666652,
+          "test_recall": 0.9433512750375012,
+          "threshold": 0.8,
+          "use_for_threshold_selection": false
+        },
+        {
+          "is_validation_selected_model_threshold": false,
+          "measured_test_fpr": 0.08021621621621622,
+          "test_f1": 0.9326438610448157,
+          "test_precision": 0.9342955813335695,
+          "test_recall": 0.9309979705285449,
+          "threshold": 0.85,
+          "use_for_threshold_selection": false
+        },
+        {
+          "is_validation_selected_model_threshold": false,
+          "measured_test_fpr": 0.052,
+          "test_f1": 0.9349680530983424,
+          "test_precision": 0.9556773940887834,
+          "test_recall": 0.9151372099179388,
+          "threshold": 0.9,
+          "use_for_threshold_selection": false
+        },
+        {
+          "is_validation_selected_model_threshold": true,
+          "measured_test_fpr": 0.04775675675675676,
+          "test_f1": 0.9350863706249435,
+          "test_precision": 0.9590251368147668,
+          "test_recall": 0.9123135974587487,
+          "threshold": 0.9079281687736511,
+          "use_for_threshold_selection": false
+        },
+        {
+          "is_validation_selected_model_threshold": false,
+          "measured_test_fpr": 0.024972972972972973,
+          "test_f1": 0.9319664276890751,
+          "test_precision": 0.977620074115339,
+          "test_recall": 0.8903864819553516,
+          "threshold": 0.95,
+          "use_for_threshold_selection": false
+        },
+        {
+          "is_validation_selected_model_threshold": false,
+          "measured_test_fpr": 0.008432432432432432,
+          "test_f1": 0.92107315920104,
+          "test_precision": 0.9920566220275981,
+          "test_recall": 0.8595693990999735,
+          "threshold": 0.98,
+          "use_for_threshold_selection": false
+        }
+      ],
+      "thresholds_from_artifact": true
+    }
+  },
+  "positive_label": "Attack",
+  "rows": 82332
+}

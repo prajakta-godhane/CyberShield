@@ -1,0 +1,456 @@
+{
+  "created_at": "2026-12-17T17:58:49.127329+00:00",
+  "dataset": "UNSW-NB15 official training split",
+  "feature_count": 42,
+  "feature_pipeline_version": "2.0.0",
+  "features": {
+    "ackdat": {
+      "max": 1.520884,
+      "min": 0.0,
+      "q001": 0.0,
+      "q999": 0.31328304000000157,
+      "type": "numeric"
+    },
+    "ct_dst_ltm": {
+      "max": 51.0,
+      "min": 1.0,
+      "q001": 1.0,
+      "q999": 45.0,
+      "type": "numeric"
+    },
+    "ct_dst_sport_ltm": {
+      "max": 46.0,
+      "min": 1.0,
+      "q001": 1.0,
+      "q999": 28.0,
+      "type": "numeric"
+    },
+    "ct_dst_src_ltm": {
+      "max": 65.0,
+      "min": 1.0,
+      "q001": 1.0,
+      "q999": 51.0,
+      "type": "numeric"
+    },
+    "ct_flw_http_mthd": {
+      "max": 30.0,
+      "min": 0.0,
+      "q001": 0.0,
+      "q999": 9.0,
+      "type": "numeric"
+    },
+    "ct_ftp_cmd": {
+      "max": 4.0,
+      "min": 0.0,
+      "q001": 0.0,
+      "q999": 1.0,
+      "type": "numeric"
+    },
+    "ct_src_dport_ltm": {
+      "max": 51.0,
+      "min": 1.0,
+      "q001": 1.0,
+      "q999": 45.0,
+      "type": "numeric"
+    },
+    "ct_src_ltm": {
+      "max": 60.0,
+      "min": 1.0,
+      "q001": 1.0,
+      "q999": 46.0,
+      "type": "numeric"
+    },
+    "ct_srv_dst": {
+      "max": 62.0,
+      "min": 1.0,
+      "q001": 1.0,
+      "q999": 51.0,
+      "type": "numeric"
+    },
+    "ct_srv_src": {
+      "max": 63.0,
+      "min": 1.0,
+      "q001": 1.0,
+      "q999": 51.0,
+      "type": "numeric"
+    },
+    "ct_state_ttl": {
+      "max": 6.0,
+      "min": 0.0,
+      "q001": 0.0,
+      "q999": 6.0,
+      "type": "numeric"
+    },
+    "dbytes": {
+      "max": 14655550.0,
+      "min": 0.0,
+      "q001": 0.0,
+      "q999": 1094788.0,
+      "type": "numeric"
+    },
+    "dinpkt": {
+      "max": 56716.824,
+      "min": 0.0,
+      "q001": 0.0,
+      "q999": 14228.993,
+      "type": "numeric"
+    },
+    "djit": {
+      "max": 289388.2697,
+      "min": 0.0,
+      "q001": 0.0,
+      "q999": 39301.5578742016,
+      "type": "numeric"
+    },
+    "dload": {
+      "max": 22422730.0,
+      "min": 0.0,
+      "q001": 0.0,
+      "q999": 16701038.740000006,
+      "type": "numeric"
+    },
+    "dloss": {
+      "max": 5484.0,
+      "min": 0.0,
+      "q001": 0.0,
+      "q999": 390.0,
+      "type": "numeric"
+    },
+    "dmean": {
+      "max": 1458.0,
+      "min": 0.0,
+      "q001": 0.0,
+      "q999": 1458.0,
+      "type": "numeric"
+    },
+    "dpkts": {
+      "max": 10974.0,
+      "min": 0.0,
+      "q001": 0.0,
+      "q999": 858.0,
+      "type": "numeric"
+    },
+    "dtcpb": {
+      "max": 4294881924.0,
+      "min": 0.0,
+      "q001": 0.0,
+      "q999": 4286686408.4400005,
+      "type": "numeric"
+    },
+    "dttl": {
+      "max": 254.0,
+      "min": 0.0,
+      "q001": 0.0,
+      "q999": 252.0,
+      "type": "numeric"
+    },
+    "dur": {
+      "max": 59.999989,
+      "min": 0.0,
+      "q001": 0.0,
+      "q999": 59.97916264,
+      "type": "numeric"
+    },
+    "dwin": {
+      "max": 255.0,
+      "min": 0.0,
+      "q001": 0.0,
+      "q999": 255.0,
+      "type": "numeric"
+    },
+    "is_ftp_login": {
+      "max": 4.0,
+      "min": 0.0,
+      "q001": 0.0,
+      "q999": 1.0,
+      "type": "numeric"
+    },
+    "is_sm_ips_ports": {
+      "max": 1.0,
+      "min": 0.0,
+      "q001": 0.0,
+      "q999": 1.0,
+      "type": "numeric"
+    },
+    "proto": {
+      "levels": [
+        "3pc",
+        "a/n",
+        "aes-sp3-d",
+        "any",
+        "argus",
+        "aris",
+        "arp",
+        "ax.25",
+        "bbn-rcc",
+        "bna",
+        "br-sat-mon",
+        "cbt",
+        "cftp",
+        "chaos",
+        "compaq-peer",
+        "cphb",
+        "cpnx",
+        "crtp",
+        "crudp",
+        "dcn",
+        "ddp",
+        "ddx",
+        "dgp",
+        "egp",
+        "eigrp",
+        "emcon",
+        "encap",
+        "etherip",
+        "fc",
+        "fire",
+        "ggp",
+        "gmtp",
+        "gre",
+        "hmp",
+        "i-nlsp",
+        "iatp",
+        "ib",
+        "icmp",
+        "idpr",
+        "idpr-cmtp",
+        "idrp",
+        "ifmp",
+        "igmp",
+        "igp",
+        "il",
+        "ip",
+        "ipcomp",
+        "ipcv",
+        "ipip",
+        "iplt",
+        "ipnip",
+        "ippc",
+        "ipv6",
+        "ipv6-frag",
+        "ipv6-no",
+        "ipv6-opts",
+        "ipv6-route",
+        "ipx-n-ip",
+        "irtp",
+        "isis",
+        "iso-ip",
+        "iso-tp4",
+        "kryptolan",
+        "l2tp",
+        "larp",
+        "leaf-1",
+        "leaf-2",
+        "merit-inp",
+        "mfe-nsp",
+        "mhrp",
+        "micp",
+        "mobile",
+        "mtp",
+        "mux",
+        "narp",
+        "netblt",
+        "nsfnet-igp",
+        "nvp",
+        "ospf",
+        "pgm",
+        "pim",
+        "pipe",
+        "pnni",
+        "pri-enc",
+        "prm",
+        "ptp",
+        "pup",
+        "pvp",
+        "qnx",
+        "rdp",
+        "rsvp",
+        "rtp",
+        "rvd",
+        "sat-expak",
+        "sat-mon",
+        "sccopmce",
+        "scps",
+        "sctp",
+        "sdrp",
+        "secure-vmtp",
+        "sep",
+        "skip",
+        "sm",
+        "smp",
+        "snp",
+        "sprite-rpc",
+        "sps",
+        "srp",
+        "st2",
+        "stp",
+        "sun-nd",
+        "swipe",
+        "tcf",
+        "tcp",
+        "tlsp",
+        "tp++",
+        "trunk-1",
+        "trunk-2",
+        "ttp",
+        "udp",
+        "unas",
+        "uti",
+        "vines",
+        "visa",
+        "vmtp",
+        "vrrp",
+        "wb-expak",
+        "wb-mon",
+        "wsn",
+        "xnet",
+        "xns-idp",
+        "xtp",
+        "zero"
+      ],
+      "type": "categorical"
+    },
+    "rate": {
+      "max": 1000000.003,
+      "min": 0.0,
+      "q001": 0.0,
+      "q999": 1000000.003,
+      "type": "numeric"
+    },
+    "response_body_len": {
+      "max": 6558056.0,
+      "min": 0.0,
+      "q001": 0.0,
+      "q999": 524288.0,
+      "type": "numeric"
+    },
+    "sbytes": {
+      "max": 12965233.0,
+      "min": 28.0,
+      "q001": 46.0,
+      "q999": 897460.8800001057,
+      "type": "numeric"
+    },
+    "service": {
+      "levels": [
+        "-",
+        "dhcp",
+        "dns",
+        "ftp",
+        "ftp-data",
+        "http",
+        "irc",
+        "pop3",
+        "radius",
+        "smtp",
+        "snmp",
+        "ssh",
+        "ssl"
+      ],
+      "type": "categorical"
+    },
+    "sinpkt": {
+      "max": 84371.496,
+      "min": 0.0,
+      "q001": 0.0,
+      "q999": 60000.824,
+      "type": "numeric"
+    },
+    "sjit": {
+      "max": 1460480.016,
+      "min": 0.0,
+      "q001": 0.0,
+      "q999": 832999.3445,
+      "type": "numeric"
+    },
+    "sload": {
+      "max": 5988000256.0,
+      "min": 0.0,
+      "q001": 0.0,
+      "q999": 2131200000.0,
+      "type": "numeric"
+    },
+    "sloss": {
+      "max": 4803.0,
+      "min": 0.0,
+      "q001": 0.0,
+      "q999": 357.6600000000035,
+      "type": "numeric"
+    },
+    "smean": {
+      "max": 1504.0,
+      "min": 28.0,
+      "q001": 39.0,
+      "q999": 1349.0,
+      "type": "numeric"
+    },
+    "spkts": {
+      "max": 9616.0,
+      "min": 1.0,
+      "q001": 1.0,
+      "q999": 792.0,
+      "type": "numeric"
+    },
+    "state": {
+      "levels": [
+        "con",
+        "eco",
+        "fin",
+        "int",
+        "no",
+        "par",
+        "req",
+        "rst",
+        "urn"
+      ],
+      "type": "categorical"
+    },
+    "stcpb": {
+      "max": 4294958913.0,
+      "min": 0.0,
+      "q001": 0.0,
+      "q999": 4286255058.9,
+      "type": "numeric"
+    },
+    "sttl": {
+      "max": 255.0,
+      "min": 0.0,
+      "q001": 0.0,
+      "q999": 254.0,
+      "type": "numeric"
+    },
+    "swin": {
+      "max": 255.0,
+      "min": 0.0,
+      "q001": 0.0,
+      "q999": 255.0,
+      "type": "numeric"
+    },
+    "synack": {
+      "max": 2.100352,
+      "min": 0.0,
+      "q001": 0.0,
+      "q999": 0.33499634000000017,
+      "type": "numeric"
+    },
+    "tcprtt": {
+      "max": 2.518893,
+      "min": 0.0,
+      "q001": 0.0,
+      "q999": 0.5792016200000014,
+      "type": "numeric"
+    },
+    "trans_depth": {
+      "max": 172.0,
+      "min": 0.0,
+      "q001": 0.0,
+      "q999": 1.0,
+      "type": "numeric"
+    }
+  },
+  "model_name": "CyberShield Random Forest Live (UNSW-NB15, 42 features)",
+  "model_version": "2.0",
+  "profile_version": "1.0",
+  "training_rows": 175341,
+  "training_sha256": "bec7dd5ec88dc2a0ccc7a07879d338395ed7421750f675fd0339e07dfe0648fa"
+}

@@ -1,0 +1,35 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Data and generated files
+data/*
+!data/.gitkeep
+
+# ZIP archives
+*.zip
+
+# macOS
+.DS_Store
+
+# Logs
+*.log
+agent/agent_id.txt
+agent/agent_key.txt
+# Runtime model artifact (keep the active, compressed model; exclude experiment binaries)
+models/*.joblib
+!models/cybershield_live_model_v1.joblib
+models/candidate_comparison/*.joblib
+models/random_forest_pipeline.joblib
+
+# Generated profiles, datasets, and local tool state
+frontend/.agents/
+frontend/.specify/
