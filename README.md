@@ -1,5 +1,9 @@
 # CyberShield
 
+## Demo video
+
+[Watch or download the CyberShield demo video](demo/CyberShield_Demo.m4v). The recording shows the local Docker demo with replayed UNSW-NB15 sample data; it is not a live capture demonstration.
+
 CyberShield is a network-flow monitoring and intrusion-detection project. A local sensor captures packets, groups them into bidirectional flows, derives a 42-feature UNSW-NB15-compatible vector, and sends the flow to a Flask API. The API validates feature values against its training profile, scores in-domain flows with the active model, stores flow provenance, and creates alerts for positive model predictions. Analysts review predictions against independently labeled flows in the dashboard.
 
 **A model prediction is a triage signal, not proof of an attack.** The included public demo uses replayed UNSW-NB15 examples with documentation-only synthetic IP addresses. It is isolated from the local capture database and does not contain your private network captures.
